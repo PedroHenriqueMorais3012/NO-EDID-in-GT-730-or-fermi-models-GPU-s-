@@ -1,0 +1,1 @@
+# NO-EDID-in-GT-730-or-fermi-models-GPU-s-
